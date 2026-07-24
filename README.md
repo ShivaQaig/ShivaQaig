@@ -78,20 +78,6 @@
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=ShivaQaig&theme=tokyonight&margin-w=15&no-frame=true"/>
-</p>
-
----
-
-## ⚡ Fun Fact
-
-> I enjoy building real-world software that combines **AI, Computer Vision, IoT, and Full Stack Development** to solve practical problems.
-
----
-
 <p align="center">
 ⭐️ Thanks for visiting my profile!
 </p>
